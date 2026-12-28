@@ -9,7 +9,7 @@ IHC_TRT_01.tif,Treated,dab_area_pct,;;;43.06
 IHC_TRT_02.tif,Treated,dab_area_pct,;;;48.79
 IHC_TRT_03.tif,Treated,dab_area_pct,;;;51.31
 IF_NEG_01.tif,Negative,mean_red,;;;1.58
-IF_POS_01.tif,Positive,mean_red,;;;46.04
+IF_POS_01.tif,Positive,mean_red,;;;64.04
 IF_TRT_01.tif,Treated,mean_red,;;;28.81
 VIAB_AFTER.tif,After,live_count,;;;29
 VIAB_AFTER.tif,After,dead_count,;;;27
